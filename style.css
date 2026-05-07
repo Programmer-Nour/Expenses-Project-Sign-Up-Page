@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.General {
+    display: flex;
+}
+
+.Left {
+    background-color: #2563EB;
+    width: 50%;
+    height: 100vh;
+    text-align: center;
+    position: relative;
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    color: white;
+}
+
+.content img {
+    background-color: transparent;
+    border-radius: 20%;
+    justify-content: center;
+    align-content: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+}
+
+.content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 20px;
+}
+
+.Right {
+    width: 50%;
+    background-color: rgb(236, 250, 250);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Content {
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    width: 60%;
+    height: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding-top: 30px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.Container {
+    width: 85%;
+    margin: auto;
+}
+
+.Content h2 {
+    font-size: 35px;
+    font-weight: bold;
+    color:#1E293B;
+    width: 85%;
+    margin: 0px auto;
+    padding-bottom: 15px;
+}
+
+.paragraph {
+    font-size: 20px;
+    font-weight: lighter;
+    color: #64748B;
+    margin-bottom: 25px;
+    width: 85%;
+    margin: 0px auto;
+    padding-bottom: 30px;
+}
+
+.Content label {
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    color: #1E293B;
+}
+
+.pass {
+    position: absolute;
+    left: 67%;
+    color: #2563EB;
+    text-decoration: none;
+}
+
+.Content input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#remember{
+    width: 10%;
+}
+
+#rememberl{
+    margin-left: -10px;
+    color: #64748B;
+    font-weight: light;
+}
+
+.Content button{
+    width: 100%;
+    outline: none;
+    border: none;
+    background-color: rgba(0, 0, 255, 0.721);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 35px;
+}
+
+.link{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 50px;
+    color: rgba(23, 22, 22, 0.692);
+}
+
+.link a{
+    text-decoration: none;
+    color: royalblue;
+    padding-left: 10px;
+}
+
+.footer{
+  position: absolute;
+  top: 95%;
+  color:#64748B;
+}
